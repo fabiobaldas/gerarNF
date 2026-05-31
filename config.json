@@ -1,0 +1,18 @@
+{
+  "servicos": [
+    {
+      "id": 1,
+      "nome": "Administração de Condomínio",
+      "descricao": "Prestação de serviços de administração de condomínio residencial.",
+      "codigo_servico": "6911700",
+      "aliquota_iss": 3.0
+    }
+  ],
+  "tributos_padrao": {
+    "pis": 0.0,
+    "cofins": 0.0,
+    "csll": 0.0
+  },
+  "simples_nacional": true,
+  "modo_debug": true
+}
